@@ -1,5 +1,7 @@
 # HygroPoint
 
+> 🇫🇷 Français (par défaut) · [🇬🇧 English](README.en.md)
+
 Estimation de l'humidité relative de l'air **à l'endroit précis que vous désignez** :
 les 24 heures passées, l'instant présent et les 72 heures à venir, recalés sur les
 mesures réelles des stations météo voisines.
