@@ -162,9 +162,9 @@ export default defineConfig(({ mode }) => {
       : {
           rollupOptions: {
             output: {
-              manualChunks: {
-                "vendor-three": ["three"],
-                "vendor-leaflet": ["leaflet", "react-leaflet"],
+              manualChunks(id) {
+                if (id.includes("three")) return "vendor-three";
+                if (id.includes("leaflet") || id.includes("react-leaflet")) return "vendor-leaflet";
               },
             },
           },
