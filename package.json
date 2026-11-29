@@ -42,7 +42,7 @@
     "@types/react": "19.3.3",
     "@types/react-dom": "19.2.3",
     "@types/three": "^0.187.0",
-    "@vitejs/plugin-react": "5.1.1",
+    "@vitejs/plugin-react": "6.3.0",
     "lighthouse": "^13.6.0",
     "tailwindcss": "4.1.17",
     "tsx": "^4.20.6",
